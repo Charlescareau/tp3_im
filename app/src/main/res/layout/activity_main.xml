@@ -45,7 +45,7 @@
             android:layout_height="132dp"
             android:layout_marginTop="32dp"
             android:contentDescription="@string/content_desc_home_icon"
-            android:src="@drawable/ic_weather_sunny" />
+            android:src="@drawable/sunny" />
 
         <LinearLayout
             android:layout_width="match_parent"

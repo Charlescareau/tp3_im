@@ -6,10 +6,10 @@ object WeatherUiMapper {
 
     fun iconRes(iconType: WeatherIconType): Int {
         return when (iconType) {
-            WeatherIconType.SUNNY -> R.drawable.ic_weather_sunny
-            WeatherIconType.CLOUDY -> R.drawable.ic_weather_cloudy
-            WeatherIconType.RAINY -> R.drawable.ic_weather_rainy
-            WeatherIconType.SNOWY -> R.drawable.ic_weather_snowy
+            WeatherIconType.SUNNY -> R.drawable.sunny
+            WeatherIconType.CLOUDY -> R.drawable.cloudy
+            WeatherIconType.RAINY -> R.drawable.rainy
+            WeatherIconType.SNOWY -> R.drawable.snowy
         }
     }
 
