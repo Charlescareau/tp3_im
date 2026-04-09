@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Météo Québec</string>
+    <string name="app_city">Québec</string>
+    <string name="city_label">Ville : Québec</string>
+    <string name="home_subtitle">Consultez rapidement les conditions météorologiques actuelles de la ville de Québec.</string>
+    <string name="home_card_title">Prêt à voir la météo?</string>
+    <string name="home_card_text">Accédez à l’écran principal pour consulter la température actuelle et les conditions du moment.</string>
+    <string name="open_weather_button">Voir la météo actuelle</string>
+    <string name="weather_screen_title">Météo actuelle</string>
+    <string name="weather_screen_subtitle">Conditions en direct pour Québec</string>
+    <string name="loading_weather">Chargement des données météo…</string>
+    <string name="error_title">Une erreur est survenue</string>
+    <string name="error_loading_weather">Impossible de charger les données météo pour le moment.</string>
+    <string name="retry_button">Réessayer</string>
+    <string name="empty_title">Données indisponibles</string>
+    <string name="empty_message">Aucune donnée météo n’est disponible actuellement.</string>
+    <string name="details_button">Afficher les détails</string>
+    <string name="back_home_button">Retour à l’accueil</string>
+    <string name="detail_screen_title">Détails météo</string>
+    <string name="back_button">Retour</string>
+    <string name="min_temp">Température min.</string>
+    <string name="max_temp">Température max.</string>
+    <string name="humidity">Humidité</string>
+    <string name="wind">Vent</string>
+    <string name="pressure">Pression</string>
+    <string name="feels_like">Ressenti</string>
+    <string name="observation_prefix">Observation : %1$s</string>
+    <string name="unknown_error">Impossible de récupérer les données météo.</string>
+    <string name="detail_unavailable">Les détails météo sont indisponibles.</string>
+    <string name="content_desc_weather_icon">Icône météo</string>
+    <string name="content_desc_home_icon">Illustration météo</string>
+</resources>

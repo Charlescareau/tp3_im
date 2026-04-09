@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_weather_cloudy" />
+
+    <item android:bottom="8dp" android:left="24dp" android:right="78dp" android:top="86dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/weather_snow_bright" />
+        </shape>
+    </item>
+
+    <item android:bottom="8dp" android:left="52dp" android:right="50dp" android:top="86dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/weather_snow" />
+        </shape>
+    </item>
+
+    <item android:bottom="8dp" android:left="80dp" android:right="22dp" android:top="86dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/weather_snow_bright" />
+        </shape>
+    </item>
+
+    <item android:bottom="2dp" android:left="34dp" android:right="88dp" android:top="96dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="@color/weather_snow" />
+        </shape>
+    </item>
+
+    <item android:bottom="2dp" android:left="62dp" android:right="60dp" android:top="96dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="@color/weather_snow_bright" />
+        </shape>
+    </item>
+
+    <item android:bottom="2dp" android:left="90dp" android:right="32dp" android:top="96dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="@color/weather_snow" />
+        </shape>
+    </item>
+</layer-list>

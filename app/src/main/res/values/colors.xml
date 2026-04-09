@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1D5AA6</color>
+    <color name="primary_dark">#143F75</color>
+    <color name="accent">#FDB813</color>
+    <color name="background_top">#EAF4FF</color>
+    <color name="background_bottom">#CFE2FF</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="info_tile_background">#EEF5FF</color>
+    <color name="text_primary">#17324D</color>
+    <color name="text_secondary">#5A7591</color>
+    <color name="error_red">#B3261E</color>
+    <color name="weather_sun">#FDB813</color>
+    <color name="weather_sun_glow">#66FFD978</color>
+    <color name="weather_sun_core">#FFF2A100</color>
+    <color name="weather_cloud">#8FA5BF</color>
+    <color name="weather_cloud_light">#DCE7F2</color>
+    <color name="weather_cloud_dark">#91A6BE</color>
+    <color name="weather_rain">#3B82F6</color>
+    <color name="weather_rain_dark">#2563EB</color>
+    <color name="weather_snow">#D9EEFF</color>
+    <color name="weather_snow_bright">#F7FBFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
